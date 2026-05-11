@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>minha pagina/title>
+        <style>
+            *{
+                 margin: 0;
+        padding: 0;
+        font-family: sans-serif;
+        background-color: #eaeaea;
+            }
+header{
+        background-color: #f0aabf;
+        color: white;
+        text-align: center;
+        padding-top:55px;
+        padding-bottom:55px;
+        font-size: 24px;
+        font-weight: bold;
+}
+section{
+   
+    width: 80px;
+    margin: 0 auto;
+
+}
+section h2{
+    margin-top: 25px;
+    border-bottom:2px solid pink;
+
+}
+section p{
+    margin-top:15px;
+    text-align: justify;
+}
+figure{
+    width: 50%;
+    margin:0 auto;
+    padding:25px;
+    padding-bottom:25px;
+text-align: center;
+font-size: 20px;
+}
+
+footer{
+        background-color: #f0aabf;
+        color: white;
+        
+
+
+}
+footer div{
+    width: 80px;
+     margin:0 auto;
+      padding:25px;
+    padding-bottom:25px;
+
+}
+img{
+    width:100%;
+
+}
+        </style>
+</head>
+<body>
+    <header>
+        <h1>
+            Minha primeira pagina 
+        </h1>
+
+    </header>
+
+    <main>
+<section>
+    <h2>
+    <em> HTML</em>
+    </h2>
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae molestiae culpa consequatur magni odit,
+         exercitationem vel quo iste necessitatibus veniam accusamus sit ipsam minima natus temporibus ratione reiciendis voluptatum harum?
+    </p>
+    <p>
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sapiente inventore soluta perferendis repudiandae quas molestiae
+         necessitatibus id eaque. Optio laborum ut quibusdam, suscipit eveniet corrupti, vel esse sapiente eaque id magnam.
+          Corporis aliquam nisi esse. Quisquam esse doloremque distinctio tenetur, laboriosam nisi amet quis vel adipisci minima,
+           veniam a sequi.
+    </p>
+    <p>
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ut porro, dignissimos possimus quidem nemo laborum quas
+         laudantium cumque provident odio mollitia molestias? Officia tenetur quo perferendis expedita quas ullam natus
+          tempora quidem eum eius. Rerum quibusdam quidem consequuntur eos dolor reiciendis vel. Illo ab odio optio ut quasi
+           ad voluptates, ratione quas explicabo aut nisi nihil similique sint, amet non quibusdam magnam consequatur porro iure officia,
+            tenetur laudantium? Sunt ut architecto non nobis dignissimos, explicabo quae.
+    </p>
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto nisi
+         ipsum, perferendis quidem maxime similique amet illum expedita praesentium,
+          facilis qui officiis magni. Dicta quis quia mollitia provident! Neque, saepe.
+    </p>
+
+    <figure>
+        <img   src="https://picsum.photos/800/300" alt="figura">
+        <figcaption>
+            Exercio Html 
+        </figcaption>
+
+
+        
+    
+
+    </figure>
+</section>
+<section>
+    <h2>
+    <em>Css</em>
+    </h2>
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae molestiae culpa consequatur magni odit,
+         exercitationem vel quo iste necessitatibus veniam accusamus sit ipsam minima natus temporibus ratione reiciendis voluptatum harum?
+    </p>
+    <p>
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sapiente inventore soluta perferendis repudiandae quas molestiae
+         necessitatibus id eaque. Optio laborum ut quibusdam, suscipit eveniet corrupti, vel esse sapiente eaque id magnam.
+          Corporis aliquam nisi esse. Quisquam esse doloremque distinctio tenetur, laboriosam nisi amet quis vel adipisci minima,
+           veniam a sequi.
+    </p>
+    <p>
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ut porro, dignissimos possimus quidem nemo laborum quas
+         laudantium cumque provident odio mollitia molestias? Officia tenetur quo perferendis expedita quas ullam natus
+          tempora quidem eum eius. Rerum quibusdam quidem consequuntur eos dolor reiciendis vel. Illo ab odio optio ut quasi
+           ad voluptates, ratione quas explicabo aut nisi nihil similique sint, amet non quibusdam magnam consequatur porro iure officia,
+            tenetur laudantium? Sunt ut architecto non nobis dignissimos, explicabo quae.
+    </p>
+    
+
+    <figure>
+        <img   src="https://picsum.photos/800/301" alt="figura">
+        <figcaption>
+            Exercio Html 
+        </figcaption>
+
+
+        
+    
+
+    </figure>
+</section>
+
+    </main>
+
+    <footer>
+        <div>
+            <ul>
+                <li> Youtuber:https://www.youtube.com/@rd3w31 </li>
+                 <li> Youtuber: </li>
+            </ul>
+        </div>
+    </footer>
+    
+</body>
+</html>
